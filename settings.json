@@ -1,7 +1,7 @@
 {
-  "name": "AFK Bot",
+  "name": "SMP",
   "bot-account": {
-    "username": "HeartOfSMP",
+    "username": "SMP",
     "password": "",
     "type": "offline"
   },
@@ -30,9 +30,9 @@
       "repeat": true,
       "repeat-delay": 500,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "Welcome!",
+        "Subscribe to SamXD Live!",
+        "Hey There XD Fam"
       ]
     },
     "chat-log": true,
